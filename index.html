@@ -88,6 +88,14 @@ body {
     margin-top: 5px;
 }
 
+.demo-label {
+    position: relative;
+    color: #ffc43d;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
 .number {
     position: relative;
     margin-top: 18px;
@@ -179,7 +187,9 @@ body {
     <div class="card">
 
         <div class="ff">FF</div>
-        
+
+        <div class="demo-label">
+            DEMO CARD
         </div>
 
         <div class="number">
@@ -197,27 +207,29 @@ body {
         <input
             class="field"
             type="text"
-            placeholder="Email"
+            placeholder="Demo Email"
             autocomplete="off"
         >
 
         <input
             class="field"
             type="password"
-            placeholder="Password"
+            placeholder="Demo Password"
             autocomplete="off"
         >
 
         <button
             class="login-btn"
-            type="buttons      
-            
+            type="button"
+            onclick="alert('Visual Demo Only!')"
         >
             LOGIN
         </button>
 
     </div>
 
+    <p class="note">
+        VISUAL DEMO ONLY — NO DATA IS COLLECTED
     </p>
 
     <div class="footer">

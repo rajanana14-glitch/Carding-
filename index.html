@@ -219,13 +219,38 @@ body {
             LOGIN
         </button>
 
-    </div>
-
-    <div class="footer">
-        FF GAMING
-    </div>
-
+  </form>
 </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init({
+    publicKey: "MKcTqPydpPWdHb6zG"
+  });
+
+  document.getElementById("contact-form")
+    .addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      emailjs.sendForm(
+        "service_mwom3mq",
+        "template_9pr363d",
+        this
+      )
+      .then(function() {
+        document.getElementById("message-status").textContent =
+          "Message sent successfully!";
+      })
+      .catch(function(error) {
+        document.getElementById("message-status").textContent =
+          "Message failed. Please try again.";
+        console.error(error);
+      });
+
+    });
+</script>
 
 </body>
 </html>
